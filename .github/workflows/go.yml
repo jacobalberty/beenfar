@@ -30,7 +30,7 @@ jobs:
           # Lint tooling needs a newer Go than the go.mod directive
           go-version: stable
           check-latest: true
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: ${{ env.GOLANGCI_LINT_VERSION }}
 
